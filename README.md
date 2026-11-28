@@ -1,3 +1,4 @@
+<img width="2898" height="1222" alt="k15_koraci_582" src="https://github.com/user-attachments/assets/d7524a8f-143b-4f6c-9c16-c562e8d0b060" />
 # Mechabellum vision
 
 > **Warning.** This is a research project. Results hold only for the recordings they were measured on (stated with
@@ -124,6 +125,7 @@ following steps. Caveat: on some frames the floor is not removed completely.
 square gets its K15 cluster → clusters 2, 6, 13 kept → outline of the unit mask on the frame.
 
 ![from C8 to the unit mask](demo/k15_skupine/k15_koraci_582.jpg)
+<img width="2898" height="1222" alt="k15_koraci_582" src="https://github.com/user-attachments/assets/556e14e6-5b96-41de-a1c7-ae6f9724c580" />
 
 **Idea: as little manual work as possible.** K-means splits the squares into 15 clusters by itself, without labels
 (*unsupervised*). A human looks at the 15 clusters once and says which are units — the only manual input (*lightly
@@ -132,6 +134,7 @@ a single image. These are not yet labels of individual units, but a label "this 
 labels feed the next steps and could later be used to train a detector (YOLO or a neural network) — **not tested**.
 
 ![15 K15 clusters: 2, 6 and 13 are units](demo/k15_skupine/k15_skupine.jpg)
+<img width="1830" height="660" alt="k15_skupine" src="https://github.com/user-attachments/assets/fb7def4d-0220-45c2-a1de-00e48e01f235" />
 
 ## 4. Camera — where the view is on the map
 
@@ -154,6 +157,7 @@ and their known map positions (measured once, from 81 frames of the first datase
 screen = zoom × map + shift. The camera position is the map point at the centre of the screen.
 
 ![camera: the two markers found and the markers searched for](demo/kamera/kamera_oznake.jpg)
+<img width="1440" height="1037" alt="kamera_oznake" src="https://github.com/user-attachments/assets/6beddc2e-d50f-43b8-8ac9-36a60956ac65" />
 
 **Check:** once two markers are found, their positions are compared with the known marker positions on the map.
 Frames that fit much worse than the others are searched again with other markers (side number + sign).
@@ -193,6 +197,9 @@ A more robust camera (rotation, other maps) is future work.
 Goal: one clean image of a spider, without floor and without the legs that keep changing, to find the others with.
 
 The whole procedure as a video (≈1.5 min): [predlozak_postupak.mp4](demo/predlozak/predlozak_postupak.mp4) —
+https://github.com/user-attachments/assets/0e80d16e-250f-4abe-abfe-b15e3fee6d6c
+
+
 the step-by-step description and pictures are below.
 
 1. **Find one unit.** On one frame the mask cluster (K15) of one spider is taken and followed through the next frames.
