@@ -53,19 +53,23 @@ Before anything can be selected, a main filter is needed: what moves on the map,
 brightness projection, colour quantisation, optical flow + edges (5 variants), battlefield only, saturation,
 difference heat map, background subtraction, per-team flow. Combinations with edges (Canny) were also in the running.
 
-All variants one by one: 
+<details open>
+<summary>All variants one by one (video)</summary>
+
 https://github.com/user-attachments/assets/600c2e93-e3fc-4747-8a07-c71ed24e3f0c
 
+</details>
 
 <details open>
 <summary>All variants on one frame of the first dataset</summary>
 
-![basic operations]
-<img width="1704" height="1080" alt="inacice_osnovne_587" src="https://github.com/user-attachments/assets/7d8fbb88-3a9b-43d4-8e7c-c42828b5809d" />
+Basic operations:
 
-![combinations, C8 framed green]
-<img width="1704" height="1350" alt="inacice_kombinacije_587" src="https://github.com/user-attachments/assets/a44cf8ab-8916-4415-af44-d9b6367d3ff3" />
+<img width="1704" height="1080" alt="basic operations" src="https://github.com/user-attachments/assets/7d8fbb88-3a9b-43d4-8e7c-c42828b5809d" />
 
+Combinations, C8 framed green:
+
+<img width="1704" height="1350" alt="combinations, C8 framed green" src="https://github.com/user-attachments/assets/a44cf8ab-8916-4415-af44-d9b6367d3ff3" />
 
 </details>
 
