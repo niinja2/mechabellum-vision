@@ -228,10 +228,20 @@ https://github.com/user-attachments/assets/0e80d16e-250f-4abe-abfe-b15e3fee6d6c
 shape); the whole box; isohypses — lines of equal brightness rank (independent of brightness and contrast), taken
 inside the 0.7 isohypse; a share of the brightest box pixels (50 % and, after blurring, 40 %). In the floor control
 the body alone separated best (d′ 9.3–9.8 vs 7.4–9.1 for the brightest 50 % and 6.7–8.1 for isohypses).
-Videos: [body vs isohypses](demo/pristupi/core2_cisto_rang.mp4), [other approaches tried](demo/pristupi/pristupi.mp4)
+
+<details open>
+<summary>Video: body vs isohypses</summary>
 
 https://github.com/user-attachments/assets/2bb09511-ff57-4f2a-bc54-86fb2714b080
+
+</details>
+
+<details open>
+<summary>Video: other approaches tried</summary>
+
 https://github.com/user-attachments/assets/3452567f-de8d-46a0-b145-cbb07d321426
+
+</details>
 
 </details>
 
