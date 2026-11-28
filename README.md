@@ -335,6 +335,11 @@ exception is spiders at a large angle (see Limitations).
 
 The whole procedure on the second dataset (mask → method 7 + 6 → objects, tracking, local search):
 [predlozak_204540.mp4](demo/predlozak/predlozak_204540.mp4). Result on the demo recording:
+
+
+https://github.com/user-attachments/assets/db329d4e-2fdf-427a-8830-0f3c098e55fc
+
+
 [kaskada_finalni_1510_1770.mp4](demo/kaskada_finalni_1510_1770.mp4)
 
 **Result on the demo recording**
@@ -365,6 +370,10 @@ a unit width), reference = the union of both, since on review all labels are rig
 | other template + blurred image | 1038 | 82 % |
 
 Comparison video: [usporedba_1510_1770.mp4](demo/usporedba/usporedba_1510_1770.mp4)
+
+
+https://github.com/user-attachments/assets/0290359c-6789-4921-b041-79edc1ec2d38
+
 
 </details>
 
