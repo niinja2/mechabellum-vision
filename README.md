@@ -104,6 +104,9 @@ So we moved to 10×10 squares and K15.
 
 Video: [prije_k15.mp4](demo/prije_k15.mp4)
 
+https://github.com/user-attachments/assets/ac292cad-ab4e-4f54-ac43-e6de5d4b6573
+
+
 ## 3. K15 — which of it is a unit
 
 **How:** the mask is split into 10×10 px squares. Each square is described by 12 colour-free numbers (brightness,
